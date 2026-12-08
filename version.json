@@ -1,0 +1,9 @@
+{
+    "version": "2.1.0",
+    "notes": "Games folder (Minesweeper, Solitaire, Blackjack), backups, a safety switch, more performance settings, and one-click updates.",
+    "kits": {
+        "Retro Desktop": "https://github.com/testingeightyone-create/Ven-Retro/releases/latest/download/RetroDesktop-kit.zip",
+        "Retro Desktop for ferventbeats": "https://github.com/testingeightyone-create/Ven-Retro/releases/latest/download/RetroDesktop-for-ferventbeats.zip",
+        "Crimson Retro Desktop": "https://github.com/testingeightyone-create/Ven-Retro/releases/latest/download/CrimsonRetro-for-tiranysso.zip"
+    }
+}
