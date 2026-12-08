@@ -1,6 +1,6 @@
 {
-    "version": "2.2.0",
-    "notes": "Boot screen and screensaver (Control Panel > Boot & screensaver).",
+    "version": "2.2.1",
+    "notes": "Fixes the Update now button (the update window never opened). Boot screen and screensaver are in Control Panel > Boot & screensaver.",
     "kits": {
         "Retro Desktop": "https://github.com/testingeightyone-create/Ven-Retro/releases/latest/download/RetroDesktop-kit.zip",
         "Retro Desktop for ferventbeats": "https://github.com/testingeightyone-create/Ven-Retro/releases/latest/download/RetroDesktop-for-ferventbeats.zip",
